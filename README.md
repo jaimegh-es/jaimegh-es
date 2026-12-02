@@ -28,40 +28,41 @@ I founded Inled Group, a Spanish software development brand focused on technolog
 <div align="center">
   <table border="0">
     <tr>
-      <td align="center" width="200" valign="top">
-        <a href="https://github.com/InledGroup" target="_blank">
-          <img src="https://img.icons8.com/fluency/96/code.png" width="90" alt="InledGroup"><br>
-          <b>InledGroup</b><br>
-          <sub>Organization on GitHub</sub>
-        </a>
+      <td align="center" width="220" valign="top">
+        <div style="border:1px solid #30363d;border-radius:12px;padding:10px;background:#0d1117;">
+          <a href="https://github.com/InledGroup" target="_blank" style="text-decoration:none;">
+            <img src="https://img.icons8.com/fluency/96/code.png" width="70" alt="InledGroup"><br>
+            <b style="color:#58a6ff;">InledGroup</b>
+          </a><br>
+          <a href="https://inled.es" target="_blank" style="text-decoration:none;color:#cb9b4c;text-decoration:underline;">
+            inled.es → website
+          </a>
+          <sub style="color:#8b949e;">Organization + website</sub>
+        </div>
       </td>
-      <td align="center" width="200" valign="top">
-        <a href="https://inled.es" target="_blank">
-          <img src="https://hosted.inled.es/img/inled-logo-full.png" width="90" alt="inled.es"><br>
-          <b>inled.es</b><br>
-          <sub>Inled Group website</sub>
-        </a>
+      <td align="center" width="220" valign="top">
+        <div style="border:1px solid #30363d;border-radius:12px;padding:10px;background:#0d1117;">
+          <a href="https://github.com/PulsarOS" target="_blank" style="text-decoration:none;">
+            <img src="https://hosted.inled.es/img/pulsar-logo-simple-sf.png" width="70" alt="Pulsar OS"><br>
+            <b style="color:#58a6ff;">Pulsar OS</b>
+          </a><br>
+          <a href="https://os.inled.es" target="_blank" style="text-decoration:none;color:#cb9b4c;text-decoration:underline;">
+            os.inled.es → website
+          </a>
+          <sub style="color:#8b949e;">Organization + website</sub>
+        </div>
       </td>
-      <td align="center" width="200" valign="top">
-        <a href="https://github.com/PulsarOS" target="_blank">
-          <img src="https://hosted.inled.es/img/pulsar-logo-simple-sf.png" width="90" alt="Pulsar OS"><br>
-          <b>Pulsar OS</b><br>
-          <sub>Organization on GitHub</sub>
-        </a>
-      </td>
-      <td align="center" width="200" valign="top">
-        <a href="https://os.inled.es" target="_blank">
-          <img src="https://hosted.inled.es/img/pulsar-logo-simple-sf.png" width="90" alt="os.inled.es"><br>
-          <b>os.inled.es</b><br>
-          <sub>Pulsar OS website</sub>
-        </a>
-      </td>
-      <td align="center" width="200" valign="top">
-        <a href="https://github.com/resymbian" target="_blank">
-          <img src="https://hosted.inled.es/img/resymbian-logo-cuadrado-fondo.png" width="90" alt="Resymbian"><br>
-          <b>Resymbian</b><br>
-          <sub>Organization on GitHub</sub>
-        </a>
+      <td align="center" width="220" valign="top">
+        <div style="border:1px solid #30363d;border-radius:12px;padding:10px;background:#0d1117;">
+          <a href="https://github.com/resymbian" target="_blank" style="text-decoration:none;">
+            <img src="https://hosted.inled.es/img/resymbian-logo-cuadrado-fondo.png" width="70" alt="Resymbian"><br>
+            <b style="color:#58a6ff;">Resymbian</b>
+          </a><br>
+          <a href="https://github.com/resymbian" target="_blank" style="text-decoration:none;color:#cb9b4c;text-decoration:underline;">
+            GitHub org
+          </a>
+          <sub style="color:#8b949e;">Organization</sub>
+        </div>
       </td>
     </tr>
   </table>
