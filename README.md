@@ -29,40 +29,25 @@ I founded Inled Group, a Spanish software development brand focused on technolog
   <table border="0">
     <tr>
       <td align="center" width="220" valign="top">
-        <div style="border:1px solid #30363d;border-radius:12px;padding:10px;background:#0d1117;">
-          <a href="https://github.com/InledGroup" target="_blank" style="text-decoration:none;">
-            <img src="https://img.icons8.com/fluency/96/code.png" width="70" alt="InledGroup"><br>
-            <b style="color:#58a6ff;">InledGroup</b>
-          </a><br>
-          <a href="https://inled.es" target="_blank" style="text-decoration:none;color:#cb9b4c;text-decoration:underline;">
-            inled.es → website
-          </a>
-          <sub style="color:#8b949e;">Organization + website</sub>
-        </div>
+        <a href="https://inled.es" target="_blank">
+          <img src="https://hosted.inled.es/img/inled-logo-full.png" width="80" alt="Inled"><br>
+          <b>Inled Group</b>
+        </a><br>
+        <sub><a href="https://inled.es" target="_blank">Web</a> · <a href="https://github.com/InledGroup" target="_blank">Org</a></sub>
       </td>
       <td align="center" width="220" valign="top">
-        <div style="border:1px solid #30363d;border-radius:12px;padding:10px;background:#0d1117;">
-          <a href="https://github.com/PulsarOS" target="_blank" style="text-decoration:none;">
-            <img src="https://hosted.inled.es/img/pulsar-logo-simple-sf.png" width="70" alt="Pulsar OS"><br>
-            <b style="color:#58a6ff;">Pulsar OS</b>
-          </a><br>
-          <a href="https://os.inled.es" target="_blank" style="text-decoration:none;color:#cb9b4c;text-decoration:underline;">
-            os.inled.es → website
-          </a>
-          <sub style="color:#8b949e;">Organization + website</sub>
-        </div>
+        <a href="https://os.inled.es" target="_blank">
+          <img src="https://hosted.inled.es/img/pulsar-logo-simple-sf.png" width="80" alt="Pulsar OS"><br>
+          <b>Pulsar OS</b>
+        </a><br>
+        <sub><a href="https://os.inled.es" target="_blank">Web</a> · <a href="https://github.com/PulsarOS" target="_blank">Org</a></sub>
       </td>
       <td align="center" width="220" valign="top">
-        <div style="border:1px solid #30363d;border-radius:12px;padding:10px;background:#0d1117;">
-          <a href="https://github.com/resymbian" target="_blank" style="text-decoration:none;">
-            <img src="https://hosted.inled.es/img/resymbian-logo-cuadrado-fondo.png" width="70" alt="Resymbian"><br>
-            <b style="color:#58a6ff;">Resymbian</b>
-          </a><br>
-          <a href="https://github.com/resymbian" target="_blank" style="text-decoration:none;color:#cb9b4c;text-decoration:underline;">
-            GitHub org
-          </a>
-          <sub style="color:#8b949e;">Organization</sub>
-        </div>
+        <a href="https://github.com/resymbian" target="_blank">
+          <img src="https://hosted.inled.es/img/resymbian-logo-cuadrado-fondo.png" width="80" alt="Resymbian"><br>
+          <b>Resymbian</b>
+        </a><br>
+        <sub><a href="https://github.com/resymbian" target="_blank">Org</a></sub>
       </td>
     </tr>
   </table>
@@ -84,8 +69,8 @@ Projects I maintain personally (outside the Inled organization):
       <sub>The bus app made by someone who uses the bus daily.</sub>
     </td>
     <td align="center" width="250" valign="top">
-      <a href="https://github.com/jaimegh-es/instiweb" target="_blank">
-        <img src="https://img.icons8.com/fluency/96/code.png" width="80" alt="Instiweb"><br>
+      <a href="https://2bach.vercel.app" target="_blank">
+        <img src="https://2bach.vercel.app/favicon.svg" width="80" alt="Instiweb"><br>
         <b>Instiweb</b>
       </a><br>
       <sub>A website for every school institute and class.</sub>
@@ -99,7 +84,7 @@ Projects I maintain personally (outside the Inled organization):
     </td>
     <td align="center" width="250" valign="top">
       <a href="https://github.com/jaimegh-es/easy-video-compressor" target="_blank">
-        <img src="https://img.icons8.com/fluency/96/code.png" width="80" alt="Easy Video Compressor"><br>
+        <img src="https://raw.githubusercontent.com/jaimegh-es/easy-video-compressor/main/data/compressor.png" width="80" alt="Easy Video Compressor"><br>
         <b>Easy Video Compressor</b>
       </a><br>
       <sub>Compress videos with less data loss. GUI.</sub>
