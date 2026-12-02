@@ -2,444 +2,125 @@
 
 # JaimeGH.
 
-**Fullstack and Linux Dev**  
+**Fullstack & Linux Developer — Founder of Inled Group**
 
+[![GitHub profile](https://img.shields.io/badge/GitHub-jaimegh-es-181717?logo=github&logoColor=white)](https://github.com/jaimegh-es)
+[![inled.es](https://img.shields.io/badge/Web-inled.es-0055ff?logo=internet-explorer&logoColor=white)](https://inled.es)
+[![InledGroup](https://img.shields.io/badge/Org-InledGroup-333?logo=github&logoColor=white)](https://github.com/InledGroup)
+[![Pulsar OS](https://img.shields.io/badge/Pulsar-OS-000?logo=github&logoColor=white)](https://github.com/PulsarOS)
+[![os.inled.es](https://img.shields.io/badge/Web-os.inled.es-0055ff?logo=internet-explorer&logoColor=white)](https://os.inled.es)
+[![Resymbian](https://img.shields.io/badge/Org-Resymbian-333?logo=github&logoColor=white)](https://github.com/resymbian)
 
-[![GitHub Stars](https://img.shields.io/github/stars/jaimegh-es?style=flat-square&logo=github&labelColor=333&color=blue)](https://github.com/jaimegh-es)  
+[Discord](https://link.inled.es/discord) · [Telegram](https://link.inled.es/telegram) · [hi@inled.es](mailto:hi@inled.es)
 
-
-
- #### [Discord](https://link.inled.es/discord) - [Telegram](https://link.inled.es/telegram)
 ---
 
 > "Programming is the cheapest way to build your dreams."
 
 </div>
 
-## Visit [inled.es](https://inled.es) to see all Inled project I made
-Inled Group is the brand i founded.
-<div align="center">
-
-### Main project rn:
-
-<table border="0">
-  <tr>
-    <td align="center" width="250" valign="top">
-      <a href="https://os.inled.es" target="_blank">
-        <img src="https://hosted.inled.es/img/pulsar-logo-simple-sf.png" width="80" alt="Pulsar"><br>
-        <b>Pulsar OS</b>
-      </a><br>
-      <sub>Lets make a better MacOS, Windows and AndroidTV replacement</sub>
-    </td>
-  </tr>
-</table>
-</div>
 ---
 
-<!-- INLED-START -->
-<table border="0">
-  <tr>
-    <td align="center" width="250" valign="top">
-      <a href="https://inled.es/apps/seafari" target="_blank">
-        <img src="https://hosted.inled.es/img/seafari.png" width="80" alt="Seafari logo"><br>
-        <b>Seafari</b>
-      </a><br>
-      <sub>The Safari experience on Linux, now stable: switch how websites see you and make the browser yours with live wallpapers.</sub>
-    </td>
-    <td align="center" width="250" valign="top">
-      <a href="https://inled.es/apps/codexbar-gnome" target="_blank">
-        <img src="https://hosted.inled.es/img/codexbar-logo.png" width="80" alt="CodexBar for GNOME logo"><br>
-        <b>CodexBar for GNOME</b>
-      </a><br>
-      <sub>Monitor your AI provider usage directly in the GNOME bar.</sub>
-    </td>
-    <td align="center" width="250" valign="top">
-      <a href="https://inled.es/apps/droidtux" target="_blank">
-        <img src="https://hosted.inled.es/img/droidtux.png" width="80" alt="DroidTux logo"><br>
-        <b>DroidTux</b>
-      </a><br>
-      <sub>Run your Android apps directly on your Linux desktop with full integration.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="250" valign="top">
-      <a href="https://inled.es/apps/ai-exporter" target="_blank">
-        <img src="https://hosted.inled.es/img/aiexporter.png" width="80" alt="AI Exporter logo"><br>
-        <b>AI Exporter</b>
-      </a><br>
-      <sub>Export your AI conversations 100% for free to WORD, PDF, MD, TXT, and JSON.</sub>
-    </td>
-    <td align="center" width="250" valign="top">
-      <a href="https://insuite.inled.es" target="_blank">
-        <img src="https://hosted.inled.es/img/insuite.svg" width="80" alt="InSuite logo"><br>
-        <b>InSuite</b>
-      </a><br>
-      <sub>The Office suite that runs in your browser is 100% private, uploads nothing to the cloud, requires no account, and is 100% made in Spain.</sub>
-    </td>
-    <td align="center" width="250" valign="top">
-      <a href="https://iccount.inled.es" target="_blank">
-        <img src="https://hosted.inled.es/img/inled-ring-v2-logo.png" width="80" alt="iccount logo"><br>
-        <b>iccount</b>
-      </a><br>
-      <sub>The ecosystem's identity layer: OAuth 2.0 and OpenID Connect, zero-knowledge by design.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="250" valign="top">
-      <a href="https://start.inled.es" target="_blank">
-        <img src="https://hosted.inled.es/img/start-simple-blanco-sinfondo.png" width="80" alt="Start logo"><br>
-        <b>Start</b>
-      </a><br>
-      <sub>The search engine of search engines, the most private and made in Spain</sub>
-    </td>
-    <td align="center" width="250" valign="top">
-      <a href="https://mypdf.inled.es" target="_blank">
-        <img src="https://hosted.inled.es/img/MYPDF.png" width="80" alt="MyPDF logo"><br>
-        <b>MyPDF</b>
-      </a><br>
-      <sub>The private and unlimited alternative to ilovePDF</sub>
-    </td>
-    <td align="center" width="250" valign="top">
-      <a href="https://mymetadata.inled.es" target="_blank">
-        <img src="https://hosted.inled.es/img/mymetadata.svg" width="80" alt="MyMetadata logo"><br>
-        <b>MyMetadata</b>
-      </a><br>
-      <sub>Metadata removers upload your file to their servers. We don't, everything is processed in your own browser.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="250" valign="top">
-      <a href="https://mdpedia.inled.es" target="_blank">
-        <img src="https://hosted.inled.es/img/mdpedia.png" width="80" alt="MDPEDIA logo"><br>
-        <b>MDPEDIA</b>
-      </a><br>
-      <sub>Knowledge for the AI Era. The Wikipedia for AI Agents.</sub>
-    </td>
-    <td align="center" width="250" valign="top">
-      <a href="https://edge.inled.es/landing" target="_blank">
-        <img src="https://hosted.inled.es/img/inledai.svg" width="80" alt="Edge AI logo"><br>
-        <b>Edge AI</b>
-      </a><br>
-      <sub>The 100% private and local alternative to AI chatbots from OpenAI and Google.</sub>
-    </td>
-    <td align="center" width="250" valign="top">
-      <a href="https://insuite.inled.es/indoc" target="_blank">
-        <img src="https://hosted.inled.es/img/INDOC.png" width="80" alt="InDoc logo"><br>
-        <b>InDoc</b>
-      </a><br>
-      <sub>Collaborative online text and document editor.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="250" valign="top">
-      <a href="https://insuite.inled.es/inmd" target="_blank">
-        <img src="https://hosted.inled.es/img/inMD.png" width="80" alt="InMD logo"><br>
-        <b>InMD</b>
-      </a><br>
-      <sub>Powerful and free visual Markdown editor.</sub>
-    </td>
-    <td align="center" width="250" valign="top">
-      <a href="https://insuite.inled.es/inqr" target="_blank">
-        <img src="https://hosted.inled.es/img/inqr.png" width="80" alt="InQR logo"><br>
-        <b>InQR</b>
-      </a><br>
-      <sub>Secure and private QR code generator.</sub>
-    </td>
-    <td align="center" width="250" valign="top">
-      <a href="https://insuite.inled.es/mdoxc" target="_blank">
-        <img src="https://hosted.inled.es/img/MDOCX.png" width="80" alt="MDocX logo"><br>
-        <b>MDocX</b>
-      </a><br>
-      <sub>Instantly convert Markdown files to DOCX and vice versa.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="250" valign="top">
-      <a href="https://devreka.inled.es" target="_blank">
-        <img src="https://hosted.inled.es/img/devreka.png" width="80" alt="Devreka! logo"><br>
-        <b>Devreka!</b>
-      </a><br>
-      <sub>Business idea generator for devs with AI.</sub>
-    </td>
-    <td align="center" width="250" valign="top">
-      <a href="https://glassy.inled.es" target="_blank">
-        <img src="https://hosted.inled.es/img/glassy.svg" width="80" alt="Glassy logo"><br>
-        <b>Glassy</b>
-      </a><br>
-      <sub>Transform SVGs to liquid glass.</sub>
-    </td>
-    <td align="center" width="250" valign="top">
-      <a href="https://matrix-www.inled.es" target="_blank">
-        <img src="https://hosted.inled.es/img/matrixwww.ico" width="80" alt="Matrix WWW logo"><br>
-        <b>Matrix WWW</b>
-      </a><br>
-      <sub>Matrix simulations, in the browser.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="250" valign="top">
-      <a href="https://aicloud.inled.es" target="_blank">
-        <img src="https://hosted.inled.es/img/inledai.svg" width="80" alt="AI Cloud logo"><br>
-        <b>AI Cloud</b>
-      </a><br>
-      <sub>Create private AI chatbots that run in the visitor's browser.</sub>
-    </td>
-    <td align="center" width="250" valign="top">
-      <a href="https://os.inled.es" target="_blank">
-        <img src="https://hosted.inled.es/img/pulsar-logo-simple-sf.png" width="80" alt="Pulsar OS logo"><br>
-        <b>Pulsar OS</b>
-      </a><br>
-      <sub>The Linux distribution that replaces Mac and will replace Windows and Android TV</sub>
-    </td>
-    <td align="center" width="250" valign="top">
-      <a href="https://inled.es/apps/discord-translate" target="_blank">
-        <img src="https://hosted.inled.es/img/discord-translate.png" width="80" alt="Discord Translate logo"><br>
-        <b>Discord Translate</b>
-      </a><br>
-      <sub>Automatic or manual translation from the right-click menu, below the message or replacing it. Free, no API key.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="250" valign="top">
-      <a href="https://inled.es/apps/macboat" target="_blank">
-        <img src="https://hosted.inled.es/img/macboat.png" width="80" alt="Macboat logo"><br>
-        <b>Macboat</b>
-      </a><br>
-      <sub>The easiest way to run macOS on Linux and Windows. Powerful, simple, and based on cutting-edge technologies.</sub>
-    </td>
-    <td align="center" width="250" valign="top">
-      <a href="https://inled.es/apps/appinstall" target="_blank">
-        <img src="https://hosted.inled.es/img/swiftinstall-logo.png" width="80" alt="AppInstall logo"><br>
-        <b>AppInstall</b>
-      </a><br>
-      <sub>Your all-in-one package manager: easily install, uninstall, and manage apps.</sub>
-    </td>
-    <td align="center" width="250" valign="top">
-      <a href="https://inled.es/apps/web2skill" target="_blank">
-        <img src="https://hosted.inled.es/img/web2skill-w2s.png" width="80" alt="web2skill logo"><br>
-        <b>web2skill</b>
-      </a><br>
-      <sub>Convert web documentation into AI-optimized Markdown skills.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="250" valign="top">
-      <a href="https://inled.es/apps/agent-tunnel" target="_blank">
-        <img src="https://hosted.inled.es/img/new-agent-tunnel.png" width="80" alt="Agent Tunnel logo"><br>
-        <b>Agent Tunnel</b>
-      </a><br>
-      <sub>Secure remote access for your AI agents: mount folders and redirect commands.</sub>
-    </td>
-    <td align="center" width="250" valign="top">
-      <a href="https://inled.es/apps/bautilus" target="_blank">
-        <img src="https://hosted.inled.es/img/bautilus.png" width="80" alt="Bautilus logo"><br>
-        <b>Bautilus</b>
-      </a><br>
-      <sub>Turn your browser into a Nautilus-style (GNOME) file explorer. Private and powerful.</sub>
-    </td>
-    <td align="center" width="250" valign="top">
-      <a href="https://inled.es/apps/tabnest" target="_blank">
-        <img src="https://hosted.inled.es/img/tabnest.png" width="80" alt="TabNest logo"><br>
-        <b>TabNest</b>
-      </a><br>
-      <sub>Your personal control center in every new tab: TV, radio, and news.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="250" valign="top">
-      <a href="https://inled.es/apps/vozes" target="_blank">
-        <img src="https://hosted.inled.es/img/vozes.png" width="80" alt="Vozes logo"><br>
-        <b>Vozes</b>
-      </a><br>
-      <sub>Voice typing for Linux, 100% local, private and instant.</sub>
-    </td>
-    <td align="center" width="250" valign="top">
-      <a href="https://inled.es/apps/weby" target="_blank">
-        <img src="https://hosted.inled.es/img/weby.gif" width="80" alt="Weby logo"><br>
-        <b>Weby</b>
-      </a><br>
-      <sub>Your local and private AI copilot that solves doubts about the web you visit.</sub>
-    </td>
-    <td align="center" width="250" valign="top">
-      <a href="https://inled.es/apps/darkreaderpdf" target="_blank">
-        <img src="https://hosted.inled.es/img/darkreaderpdf.png" width="80" alt="Dark Reader PDF logo"><br>
-        <b>Dark Reader PDF</b>
-      </a><br>
-      <sub>Open your PDF files in a true, customizable dark mode.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="250" valign="top">
-      <a href="https://oap.inled.es" target="_blank">
-        <img src="https://hosted.inled.es/img/oap.png" width="80" alt="OAP logo"><br>
-        <b>OAP</b>
-      </a><br>
-      <sub>Set your goals and mark them as completed. Ideal for organization, autism, and ADHD.</sub>
-    </td>
-    <td align="center" width="250" valign="top">
-      <a href="https://inled.es/apps/tuby" target="_blank">
-        <img src="https://hosted.inled.es/img/tuby.png" width="80" alt="Tuby logo"><br>
-        <b>Tuby</b>
-      </a><br>
-      <sub>Download YT videos and audio with maximum quality in 3 clicks. Isolated and secure.</sub>
-    </td>
-    <td align="center" width="250" valign="top">
-      <a href="https://inled.es/bastion" target="_blank">
-        <img src="https://hosted.inled.es/img/bastion.png" width="80" alt="Bastion Browser logo"><br>
-        <b>Bastion Browser</b>
-      </a><br>
-      <sub>Ultra-secure browsing through remote isolation and network hardening.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="250" valign="top">
-      <a href="https://inled.es/apps/cleany" target="_blank">
-        <img src="https://hosted.inled.es/img/cleany.png" width="80" alt="Cleany logo"><br>
-        <b>Cleany</b>
-      </a><br>
-      <sub>A perfect extension for public or shared computers.</sub>
-    </td>
-    <td align="center" width="250" valign="top">
-      <a href="https://inled.es/apps/startchat" target="_blank">
-        <img src="https://hosted.inled.es/img/startchat.png" width="80" alt="Startchat logo"><br>
-        <b>Startchat</b>
-      </a><br>
-      <sub>Chat on the same Wi-Fi network, without external servers.</sub>
-    </td>
-    <td align="center" width="250" valign="top">
-      <a href="https://inled.es/apps/inshare" target="_blank">
-        <img src="https://hosted.inled.es/img/inshare.capture.png" width="80" alt="InShare logo"><br>
-        <b>InShare</b>
-      </a><br>
-      <sub>Share files across the local network in a 100% private way.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="250" valign="top">
-      <a href="https://inled.es/apps/moodlenotifier" target="_blank">
-        <img src="https://hosted.inled.es/img/moodlenotifier.png" width="80" alt="Moodle Notifier logo"><br>
-        <b>Moodle Notifier</b>
-      </a><br>
-      <sub>Stay up to date with your Moodle news.</sub>
-    </td>
-    <td align="center" width="250" valign="top">
-      <a href="https://inled.es/apps/warp-vpn" target="_blank">
-        <img src="https://hosted.inled.es/img/warpupscale.png" width="80" alt="Warp VPN GUI logo"><br>
-        <b>Warp VPN GUI</b>
-      </a><br>
-      <sub>Super simple graphical interface to manage Cloudflare's free VPN: Warp.</sub>
-    </td>
-    <td align="center" width="250" valign="top">
-      <a href="https://inled.es/apps/startomnibox" target="_blank">
-        <img src="https://hosted.inled.es/img/icon128.png" width="80" alt="Start Omnibox logo"><br>
-        <b>Start Omnibox</b>
-      </a><br>
-      <sub>Use the search engine you want. Easy, in 3 clicks.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="250" valign="top">
-      <a href="https://inled.es/apps/startntp" target="_blank">
-        <img src="https://hosted.inled.es/img/start.newtabpage.png" width="80" alt="Start New Tab Page logo"><br>
-        <b>Start New Tab Page</b>
-      </a><br>
-      <sub>Experience productivity with Start as your home page.</sub>
-    </td>
-    <td align="center" width="250" valign="top">
-      <a href="https://inled.es/apps/winerror" target="_blank">
-        <img src="https://hosted.inled.es/img/winerror.png" width="80" alt="Windows Error logo"><br>
-        <b>Windows Error</b>
-      </a><br>
-      <sub>Enjoy the Windows XP error window on your Mac.</sub>
-    </td>
-    <td align="center" width="250" valign="top">
-      <a href="https://inled.es/apps/winbsod" target="_blank">
-        <img src="https://hosted.inled.es/img/winbsod.png" width="80" alt="WinBSOD logo"><br>
-        <b>WinBSOD</b>
-      </a><br>
-      <sub>Simulate the Windows BSOD... on your Mac!</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="250" valign="top">
-      <a href="https://inled.es/apps/tabstacker" target="_blank">
-        <img src="https://hosted.inled.es/img/tabstacker.png" width="80" alt="Tabstacker logo"><br>
-        <b>Tabstacker</b>
-      </a><br>
-      <sub>Save tabs, send them and do everything with them easily.</sub>
-    </td>
-    <td align="center" width="250" valign="top">
-      <a href="https://inled.es/apps/archive.is" target="_blank">
-        <img src="https://hosted.inled.es/img/archive.is.png" width="80" alt="Open in Archive.is logo"><br>
-        <b>Open in Archive.is</b>
-      </a><br>
-      <sub>Open the page in archive.is with one click.</sub>
-    </td>
-    <td align="center" width="250" valign="top">
-      <a href="https://inled.es/apps/memorywarn" target="_blank">
-        <img src="https://hosted.inled.es/img/memory-warn-logo.png" width="80" alt="Memory Warn logo"><br>
-        <b>Memory Warn</b>
-      </a><br>
-      <sub>Warns when your computer's memory usage exceeds a set threshold.</sub>
-    </td>
-  </tr>
-</table>
+## Inled Group
 
-<!-- INLED-END -->
+I founded Inled Group, a Spanish software development brand focused on technological sovereignty, privacy and open source. All Inled projects are maintained under the organization, and I dedicate most of my time to them.
 
-##  Personal Projects
-
-<table border="0">
-  <tr>
-  <td align="center" width="250">
-  <a href="https://github.com/jaimegh-es/openwrt-telegram-notifier" target="_blank">
-      <img src="https://img.icons8.com/fluency/96/code.png" width="80"><br>
-      <b>OpenWRT Telegram Notifier</b><br>
-      <sub>Cada vez que alguien se conecta a la VPN o accede al router por SSH recibo una notificación en Telegram</sub><br>
-    </a>
-    </td>
-    <td align="center" width="250">
-  <a href="https://github.com/jaimegh-es/docker-termux" target="_blank">
-      <img src="https://raw.githubusercontent.com/jaimegh-es/docker-termux/main/docker-termux-gemini.png" width="80"><br>
-      <b>Docker on Termux on Android</b><br>
-      <sub>Instrucciones para poder ejecutar un contenedor docker o CasaOS en Termux en Android</sub><br>
-    </a>
-    </td>
-    <td align="center" width="250">
-  <a href="https://github.com/jaimegh-es/oh-my-posh-espa-a" target="_blank">
-      <img src="https://raw.githubusercontent.com/jaimegh-es/oh-my-posh-espa-a/main/secreenshot.png" width="80"><br>
-      <b>Oh My Posh Spain Theme</b><br>
-      <sub>El tema que uso en mi terminal. Con los colores de la bandera de España. (No relacionado con politica)</sub><br>
-    </a>
-    </td>
-    </tr>
+<div align="center">
+  <table border="0">
     <tr>
-    <td align="center" width="250">
-  <a href="https://github.com/jaimegh-es/corunabus" target="_blank">
-      <img src="https://github.com/jaimegh-es/corunabus/raw/main/public/corunabus.svg" width="80"><br>
-      <b>Coruña Bus</b><br>
-      <sub>La app de los buses creada por quien usa el bus diariamente. Lo que necesitas, lo tiene</sub><br>
-    </a>
-    </td>
-      </tr>
-
-</table>
-
-## Stats & Activity  
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=jaimegh-es&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jaimegh-es&layout=compact&theme=dark&hide_border=true&bg_color=0D1117" alt="Top Languages" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=jaimegh-es&theme=dark&hide_border=true&background=0D1117" alt="GitHub Streak" />
-
+      <td align="center" width="200" valign="top">
+        <a href="https://inled.es" target="_blank">
+          <img src="https://hosted.inled.es/img/inled-logo-full.png" width="90" alt="Inled"><br>
+          <b>inled.es</b><br>
+          <sub>Inled Group website</sub>
+        </a>
+      </td>
+      <td align="center" width="200" valign="top">
+        <a href="https://github.com/InledGroup" target="_blank">
+          <img src="https://img.icons8.com/fluency/96/code.png" width="90" alt="InledGroup"><br>
+          <b>InledGroup</b><br>
+          <sub>Organization on GitHub</sub>
+        </a>
+      </td>
+      <td align="center" width="200" valign="top">
+        <a href="https://github.com/PulsarOS" target="_blank">
+          <img src="https://hosted.inled.es/img/pulsar-logo-simple-sf.png" width="90" alt="Pulsar OS"><br>
+          <b>Pulsar OS</b><br>
+          <sub>Organization on GitHub</sub>
+        </a>
+      </td>
+      <td align="center" width="200" valign="top">
+        <a href="https://os.inled.es" target="_blank">
+          <img src="https://hosted.inled.es/img/pulsar-logo-simple-sf.png" width="90" alt="os.inled.es"><br>
+          <b>os.inled.es</b><br>
+          <sub>Pulsar OS website</sub>
+        </a>
+      </td>
+      <td align="center" width="200" valign="top">
+        <a href="https://github.com/resymbian" target="_blank">
+          <img src="https://hosted.inled.es/img/resymbian-logo-cuadrado-fondo.png" width="90" alt="Resymbian"><br>
+          <b>Resymbian</b><br>
+          <sub>Organization on GitHub</sub>
+        </a>
+      </td>
+    </tr>
+  </table>
 </div>
 
 ---
 
+## Personal Projects
+
+Projects I maintain personally (outside the Inled organization):
+
+<table border="0">
+  <tr>
+    <td align="center" width="250" valign="top">
+      <a href="https://github.com/jaimegh-es/corunabus" target="_blank">
+        <img src="https://github.com/jaimegh-es/corunabus/raw/main/public/corunabus.svg" width="80" alt="Coruna Bus"><br>
+        <b>Coruña Bus</b>
+      </a><br>
+      <sub>The bus app made by someone who uses the bus daily.</sub>
+    </td>
+    <td align="center" width="250" valign="top">
+      <a href="https://github.com/jaimegh-es/instiweb" target="_blank">
+        <img src="https://img.icons8.com/fluency/96/code.png" width="80" alt="Instiweb"><br>
+        <b>Instiweb</b>
+      </a><br>
+      <sub>A website for every school institute and class.</sub>
+    </td>
+    <td align="center" width="250" valign="top">
+      <a href="https://github.com/jaimegh-es/tyrell" target="_blank">
+        <img src="https://img.icons8.com/fluency/96/code.png" width="80" alt="Tyrell"><br>
+        <b>Tyrell</b>
+      </a><br>
+      <sub>Switch between AI CLIs without losing conversations and context.</sub>
+    </td>
+    <td align="center" width="250" valign="top">
+      <a href="https://github.com/jaimegh-es/easy-video-compressor" target="_blank">
+        <img src="https://img.icons8.com/fluency/96/code.png" width="80" alt="Easy Video Compressor"><br>
+        <b>Easy Video Compressor</b>
+      </a><br>
+      <sub>Compress videos with less data loss. GUI.</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Contributions & Highlights
+
+- **OpenClaw** — Collaborator.
+- **CodexBar for GNOME** — Created the GNOME port of CodexBar. Received praise from Peter Steinberger himself.
+
+---
+
+### About the repositories in this profile
+
+Part of the repositories here are web design works, personal repos created to cover concrete needs, and old archived projects from before I created the Inled organization. You can see all Inled projects at [inled.es](https://inled.es).
+
+---
+
 <div align="center">
-  <sub>Hecho con ❤️ por JaimeGH | Actualizado automáticamente vía GitHub Actions</sub>
+  <sub>Made by JaimeGH</sub>
 </div>
