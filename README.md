@@ -70,7 +70,7 @@ Projects I maintain personally (outside the Inled organization):
     </td>
     <td align="center" width="250" valign="top">
       <a href="https://2bach.vercel.app" target="_blank">
-        <img src="https://2bach.vercel.app/favicon.svg" width="80" alt="Instiweb"><br>
+        <img src="https://raw.githubusercontent.com/jaimegh-es/instiweb/main/public/favicon.svg" width="80" alt="Instiweb"><br>
         <b>Instiweb</b>
       </a><br>
       <sub>A website for every school institute and class.</sub>
@@ -91,6 +91,19 @@ Projects I maintain personally (outside the Inled organization):
     </td>
   </tr>
 </table>
+
+---
+
+## AI CLIs I use with Tyrell
+
+To avoid paying more than 20 EUR for Gemini and have unlimited usage of others, I rotate between these CLIs (ordered by most used):
+
+1. **Antigravity** — Students free plan
+2. **Freebuff** — [Referral code](https://freebuff.com/get-started?ref=ref-873d0ce3-9186-4dcb-a10d-76c866158dc6&via=cli_link&referrer=Jaime+Gonz%C3%A1lez+Herr%C3%A1iz)
+3. **Opencode** — Big pickle
+4. **Cline** — Free models
+5. **Kilo Code**
+6. **Cursor** — Free tier
 
 ---
 
