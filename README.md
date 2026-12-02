@@ -2,9 +2,8 @@
 
 # JaimeGH.
 
-**Fullstack & Linux Developer — Founder of Inled Group**
+**Fullstack & Linux Developer - Founder of Inled Group**
 
-[![GitHub profile](https://img.shields.io/badge/GitHub-jaimegh-es-181717?logo=github&logoColor=white)](https://github.com/jaimegh-es)
 [![inled.es](https://img.shields.io/badge/Web-inled.es-0055ff?logo=internet-explorer&logoColor=white)](https://inled.es)
 [![InledGroup](https://img.shields.io/badge/Org-InledGroup-333?logo=github&logoColor=white)](https://github.com/InledGroup)
 [![Pulsar OS](https://img.shields.io/badge/Pulsar-OS-000?logo=github&logoColor=white)](https://github.com/PulsarOS)
@@ -21,9 +20,9 @@
 
 ---
 
-## Inled Group
+## Most of my work is on this orgs
 
-I founded Inled Group, a Spanish software development brand focused on technological sovereignty, privacy and open source. All Inled projects are maintained under the organization, and I dedicate most of my time to them.
+Founder and main dev at InledGroup, PulsarOS and Resymbian. Check them out!
 
 <div align="center">
   <table border="0">
@@ -57,7 +56,7 @@ I founded Inled Group, a Spanish software development brand focused on technolog
 
 ## Personal Projects
 
-Projects I maintain personally (outside the Inled organization):
+Projects to solve certain specific needs
 
 <table border="0">
   <tr>
@@ -73,7 +72,7 @@ Projects I maintain personally (outside the Inled organization):
         <img src="https://raw.githubusercontent.com/jaimegh-es/instiweb/main/public/favicon.svg" width="80" alt="Instiweb"><br>
         <b>Instiweb</b>
       </a><br>
-      <sub>A website for every school institute and class.</sub>
+      <sub>Website form my class. Widely used by classmates and parents.</sub>
     </td>
     <td align="center" width="250" valign="top">
       <a href="https://github.com/jaimegh-es/tyrell" target="_blank">
@@ -98,25 +97,36 @@ Projects I maintain personally (outside the Inled organization):
 
 To avoid paying more than 20 EUR for Gemini and have unlimited usage of others, I rotate between these CLIs (ordered by most used):
 
-1. **Antigravity** — Students free plan
-2. **Freebuff** — [Referral code](https://freebuff.com/get-started?ref=ref-873d0ce3-9186-4dcb-a10d-76c866158dc6&via=cli_link&referrer=Jaime+Gonz%C3%A1lez+Herr%C3%A1iz)
-3. **Opencode** — Big pickle
-4. **Cline** — Free models
-5. **Kilo Code**
-6. **Cursor** — Free tier
+1. **Antigravity** - 20 eur cheap plan
+2. **Freebuff** - [Friendly link](https://freebuff.com/get-started?ref=ref-873d0ce3-9186-4dcb-a10d-76c866158dc6&via=cli_link&referrer=Jaime+Gonz%C3%A1lez+Herr%C3%A1iz)
+3. **Opencode** - Big pickle free
+4. **Cline** - Free models
+5. **Kilo Code** - Free models
+6. **Cursor** - Free tier
 
+### AI's that I use to develop the specifications of a project idea
+- **Gemini web**
+- **Google AI mode**
+
+---
+## Core values  
+- No politics or ideology on tech
+- No AI-slop, AI for quality
+- Full privacy, e2e reproducible builds and P2P
+- Freedom
 ---
 
 ## Contributions & Highlights
 
-- **OpenClaw** — Collaborator.
-- **CodexBar for GNOME** — Created the GNOME port of CodexBar. Received praise from Peter Steinberger himself.
+- **OpenClaw** - Added support for Mistral.
+- **CodexBar for GNOME** - Created the GNOME port of CodexBar. Received praise from Peter Steinberger himself.
+- **Founder and main dev of Pulsar OS and all Inled Group**
 
 ---
 
 ### About the repositories in this profile
 
-Part of the repositories here are web design works, personal repos created to cover concrete needs, and old archived projects from before I created the Inled organization. You can see all Inled projects at [inled.es](https://inled.es).
+Part of the repositories here are web design works, personal repos created to cover concrete needs, and old archived projects from before I created the Inled organization. You can see all Inled projects at my orgs.
 
 ---
 
