@@ -29,17 +29,17 @@ I founded Inled Group, a Spanish software development brand focused on technolog
   <table border="0">
     <tr>
       <td align="center" width="200" valign="top">
-        <a href="https://inled.es" target="_blank">
-          <img src="https://hosted.inled.es/img/inled-logo-full.png" width="90" alt="Inled"><br>
-          <b>inled.es</b><br>
-          <sub>Inled Group website</sub>
-        </a>
-      </td>
-      <td align="center" width="200" valign="top">
         <a href="https://github.com/InledGroup" target="_blank">
           <img src="https://img.icons8.com/fluency/96/code.png" width="90" alt="InledGroup"><br>
           <b>InledGroup</b><br>
           <sub>Organization on GitHub</sub>
+        </a>
+      </td>
+      <td align="center" width="200" valign="top">
+        <a href="https://inled.es" target="_blank">
+          <img src="https://hosted.inled.es/img/inled-logo-full.png" width="90" alt="inled.es"><br>
+          <b>inled.es</b><br>
+          <sub>Inled Group website</sub>
         </a>
       </td>
       <td align="center" width="200" valign="top">
