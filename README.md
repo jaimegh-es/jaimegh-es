@@ -92,24 +92,8 @@ Projects to solve certain specific needs
 </table>
 
 ---
-
-## AI CLIs I use with Tyrell
-
-To avoid paying more than 20 EUR for Gemini and have unlimited usage of others, I rotate between these CLIs (ordered by most used):
-
-1. **Antigravity** - 20 eur cheap plan
-2. **Freebuff** - [Friendly link](https://freebuff.com/get-started?ref=ref-873d0ce3-9186-4dcb-a10d-76c866158dc6&via=cli_link&referrer=Jaime+Gonz%C3%A1lez+Herr%C3%A1iz)
-3. **Opencode** - Big pickle free
-4. **Cline** - Free models
-5. **Kilo Code** - Free models
-6. **Cursor** - Free tier
-
-### AI's that I use to develop the specifications of a project idea
-- **Gemini web**
-- **Google AI mode**
-
----
 ## Core values  
+- Friendly community
 - No politics or ideology on tech
 - No AI-slop, AI for quality
 - Full privacy, e2e reproducible builds and P2P
